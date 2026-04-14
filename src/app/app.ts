@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Stopwatch } from './stopwatch/stopwatch';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Stopwatch, RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
